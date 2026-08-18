@@ -1,0 +1,231 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+* {
+    margin: 0px;
+    padding: 0;
+    font-family: roboto-mono, monospace;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #6c568a;
+    color: #ffffff;
+    line-height: 1.5;
+    margin: 5px;
+    padding: 0;
+}
+
+.particulas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    opacity: 0.5;
+    background: radial-gradient(circle at 15% 25%, #fafd35 0%, transparent 20%),
+        radial-gradient(circle at 70% 40%, #fafd35 0%, transparent 20%),
+        radial-gradient(circle at 80% 75%, #fafd35 0%, transparent 20%),
+        radial-gradient(circle at 30% 90%, #fafd35 0%, transparent 20%);
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    margin-top: 2rem;
+    text-align: center;
+}
+
+.navegação {
+    position: fixed;
+    top: 0;
+    background: transparent;
+    width: 100%;
+    z-index: 100;
+    padding: 1.5rem;
+}
+ 
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    list-style: none;
+}
+
+.menu-link {
+    text-decoration: none;
+    color: white;
+    font-weight: 500px;
+    position: relative;
+    padding: 0.5rem 0;
+}
+
+.menu-link::after{
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: #f9faba;
+    transition: width 0.3s ease-in-out;
+}
+
+.menu-link:hover::after {
+    width: 100%;
+}
+
+.foto-perfil {
+    display: block;
+    margin: 20px auto;
+    border-radius: 10%;
+    border: 5px solid #f9faba;
+    box-shadow: #f9faba 0 0 20px;
+    width: 400px;
+    height: 400px;
+    transition: all 0.5s ease-in-out;
+}
+
+.foto-perfil:hover {
+    transform: scale(1.05);
+    box-shadow: #f9faba 0 0 30px;
+}
+
+.sobre-mim {
+    color: #ffffff;
+    padding: 5px;
+    margin: 20px auto;
+    text-align: center;    
+}
+
+.projetos-titulo {
+    color: #ffffff;
+    padding: 5px;
+    margin: 20px auto;
+    text-align: center; 
+}
+
+.projetos-link {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 500px;
+    position: relative;
+    padding: 0.5rem 0;
+    font-weight: bold;
+}
+
+.projetos-link::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: #f9faba;
+    transition: width 0.3s ease-in-out;
+}
+
+.projetos-link:hover::after {
+    width: 100%;
+}
+
+.curiosidades-titulo {
+    color: #ffffff;
+    padding: 5px;
+    margin: 20px auto;
+    text-align: center;  
+}
+
+.curiosidades-link {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 500px;
+    position: relative;
+    padding: 0.5rem 0;
+    font-weight: bold;
+}
+
+.curiosidades-link::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: #f9faba;
+    transition: width 0.3s ease-in-out;
+}
+
+.curiosidades-link:hover::after {
+    width: 100%;
+}
+
+.hobbies-titulo {
+    color: #ffffff;
+    padding: 5px;
+    margin: 20px auto;
+    text-align: center; 
+}
+
+.hobbies-imagens {
+    margin: 20px auto;
+    border-radius: 10%;
+    border: 5px solid #f9faba;
+    box-shadow: #f9faba 0 0 20px;
+    width: 200px;
+    height: 150px;
+    transition: all 0.5s ease-in-out;
+}
+    
+.hobbies-imagens:hover {
+    transform: scale(1.05);
+    box-shadow: #6c568a 0 0 30px;
+}
+
+.contato-titulo {
+    color: #ffffff;
+    padding: 5px;
+    margin: 20px auto;
+    text-align: center; 
+}
+
+.contato-link {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 500px;
+    position: relative;
+    padding: 0.5rem 0;
+    font-weight: bold;
+}
+
+.contato-link::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: #f9faba;
+    transition: width 0.3s ease-in-out;
+}
+
+.contato-link:hover::after {
+    width: 100%;
+}
+
+header {
+    color: rgb(255, 255, 255);
+    padding: 10px 0;
+    text-align: center;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: white;
+}
+
